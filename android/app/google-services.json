@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "73764469139",
+    "project_id": "pg-app-6a35a",
+    "storage_bucket": "pg-app-6a35a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:73764469139:android:3ab6380eb43ff28e4f1066",
+        "android_client_info": {
+          "package_name": "com.example.pg_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDWtvIKbWPHfl0HmC_JfutnWQ6Vh597BF8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
