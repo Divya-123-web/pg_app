@@ -1,17 +1,57 @@
-# pg_app
+# PG App (Paying Guest App)
 
-A new Flutter project.
+A Flutter mobile app to find and manage Paying Guest (PG) accommodations, built with Firebase.
+
+## Features
+
+- User authentication (Firebase Auth)
+- Add and browse PG listings (Cloud Firestore)
+- Image upload for PG listings (Cloudinary)
+- Location and map view (Google Maps)
+- Push notification when a new PG is added (Firebase Cloud Messaging, demo setup)
+
+## Tech Stack
+
+- Flutter and Dart
+- Firebase: Auth, Firestore, FCM
+- Provider (state management)
+- Google Maps API
+- Cloudinary (image hosting)
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+### 1. Clone the repository
 
-A few resources to get you started if this is your first Flutter project:
+```bash
+git clone https://github.com/Divya-123-web/pg_app.git
+cd pg_app
+```
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+### 2. Install packages
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```bash
+flutter pub get
+```
+
+### 3. Add the secret files (not included in this repo)
+
+These files are kept out of GitHub for security. Add them yourself:
+
+- `assets/service_account.json`: Firebase service account key, used by the demo push notification sender
+- `android/app/google-services.json`: Firebase Android config (if not already present)
+
+### 4. Run the app
+
+```bash
+flutter run
+```
+
+## Notes
+
+- The push notification sender uses a service account key inside the app. This is for demo purposes only. In a real project, send notifications from a secure backend such as Cloud Functions.
+
+## Author
+
+Divya Dharshini J
+- Email: divya.jo2004@gmail.com
+- GitHub: [Divya-123-web](https://github.com/Divya-123-web)
